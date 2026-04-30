@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qmove – Türkiye'nin Öncü Nakliye Uygulaması</title>
+    <meta name="description" content="Qmove ile şehir içi teslimat, evden eve nakliyat, şehirler arası nakliyat, parça yük taşıma ve ofis taşıma. 10 saniyede şoför, %15-30 daha uygun, GPS takip, tam sigorta.">
+    <meta name="keywords" content="nakliye uygulaması, ucuz nakliyat, hızlı teslimat, Qmove, şehir içi nakliye, evden eve taşıma, parça yük gönderme, nakliyat fiyat hesaplama">
+    <meta property="og:title" content="Qmove – Türkiye'nin Öncü Nakliye Uygulaması">
+    <meta property="og:description" content="Şehir içi teslimattan şehirler arası nakliyata, ev taşımadan ofis taşımaya kadar 7/24 hizmet.">
+    <meta property="og:url" content="https://qmove.com/tr-tr/">
+    <meta property="og:type" content="website">
+    <link rel="canonical" href="https://qmove.com/tr-tr/">
+    <link rel="alternate" hreflang="tr" href="https://qmove.com/tr-tr/">
+    <link rel="alternate" hreflang="en" href="https://qmove.com/en/">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"Organization","name":"Qmove","description":"Türkiye'nin öncü nakliye platformu.","url":"https://qmove.com","areaServed":"Turkey"}
+    </script>
+</head>
+<body>
+
+<!-- Header -->
+<header class="header" id="header">
+    <div class="container">
+        <div class="header-content">
+            <a href="index.html" class="logo">
+                <span class="logo-icon"><svg width="40" height="40" viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="8" fill="#1a7344"/><path d="M12 12h16v16H12z" stroke="white" stroke-width="2"/><path d="M20 12v16M12 20h16" stroke="white" stroke-width="2"/></svg></span>
+                <span class="logo-text">Qmove</span>
+            </a>
+            <nav class="nav" id="mainNav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link active">Ana Sayfa</a></li>
+                    <li><a href="gonderici.html" class="nav-link">Gönderici</a></li>
+                    <li><a href="sofor-ol.html" class="nav-link">Şoför Ol</a></li>
+                    <li><a href="fiyat-hesapla.html" class="nav-link">Fiyat Hesapla</a></li>
+                    <li>
+                        <a href="hizmetler/evden-eve-nakliyat.html" class="nav-link nav-dropdown-trigger">Hizmetler</a>
+                        <input type="checkbox" class="nav-sub-toggle" id="nav-hizmetler">
+                        <label for="nav-hizmetler" class="nav-submenu-trigger"></label>
+                        <div class="nav-submenu hizmetler-sub">
+                            <a href="hizmetler/evden-eve-nakliyat.html">Evden Eve Nakliyat</a>
+                            <a href="hizmetler/sehir-ici-nakliyat.html">Şehir İçi Nakliyat</a>
+                            <a href="hizmetler/sehirler-arasi-nakliyat.html">Şehirler Arası Nakliyat</a>
+                            <a href="hizmetler/parca-yuk-nakliyati.html">Parça Yük Nakliyatı</a>
+                            <a href="hizmetler/ofis-tasima.html">Ofis Taşıma</a>
+                        </div>
+                    </li>
+                    <li>
+                        <a href="sehirler/" class="nav-link nav-dropdown-trigger">Şehirler</a>
+                        <input type="checkbox" class="nav-sub-toggle" id="nav-sehirler">
+                        <label for="nav-sehirler" class="nav-submenu-trigger"></label>
+                        <div class="nav-submenu sehirler-sub">
+                            <a href="sehirler/">Tüm Şehirler</a>
+                            <a href="sehirler/istanbul-nakliyat.html">İstanbul</a>
+                            <a href="sehirler/ankara-nakliyat.html">Ankara</a>
+                            <a href="sehirler/izmir-nakliyat.html">İzmir</a>
+                            <a href="sehirler/antalya-nakliyat.html">Antalya</a>
+                            <a href="sehirler/bursa-nakliyat.html">Bursa</a>
+                        </div>
+                    </li>
+                    <li>
+                        <a href="hakkimizda.html" class="nav-link nav-dropdown-trigger">Hakkımızda</a>
+                        <input type="checkbox" class="nav-sub-toggle" id="nav-hakkimizda">
+                        <label for="nav-hakkimizda" class="nav-submenu-trigger"></label>
+                        <div class="nav-submenu hakkimizda-sub">
+                            <a href="join-us.html">Bize Katılın</a>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="fiyat-hesapla.html" class="btn btn-primary">Fiyat Hesapla</a>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menü"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </div>
+</header>
+
+<!-- Mobile Nav Overlay -->
+<div class="mobile-nav-overlay" id="mobileNavOverlay">
+    <button class="mobile-nav-close" id="mobileNavClose">×</button>
+    <ul class="mobile-nav-list">
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="gonderici.html">Gönderici</a></li>
+        <li><a href="sofor-ol.html">Şoför Ol</a></li>
+        <li><a href="fiyat-hesapla.html">Fiyat Hesapla</a></li>
+        <li class="mobile-nav-has-sub">
+            <span>Hizmetler</span>
+            <input type="checkbox" class="nav-sub-toggle" id="mob-hizmetler">
+            <label for="mob-hizmetler" class="mobile-sub-toggle"></label>
+            <ul class="mobile-sub-nav">
+                <li><a href="hizmetler/evden-eve-nakliyat.html">Evden Eve Nakliyat</a></li>
+                <li><a href="hizmetler/sehir-ici-nakliyat.html">Şehir İçi Nakliyat</a></li>
+                <li><a href="hizmetler/sehirler-arasi-nakliyat.html">Şehirler Arası Nakliyat</a></li>
+                <li><a href="hizmetler/parca-yuk-nakliyati.html">Parça Yük Nakliyatı</a></li>
+                <li><a href="hizmetler/ofis-tasima.html">Ofis Taşıma</a></li>
+            </ul>
+        </li>
+        <li class="mobile-nav-has-sub">
+            <span>Şehirler</span>
+            <input type="checkbox" class="nav-sub-toggle" id="mob-sehirler">
+            <label for="mob-sehirler" class="mobile-sub-toggle"></label>
+            <ul class="mobile-sub-nav">
+                <li><a href="sehirler/">Tüm Şehirler</a></li>
+                <li><a href="sehirler/istanbul-nakliyat.html">İstanbul</a></li>
+                <li><a href="sehirler/ankara-nakliyat.html">Ankara</a></li>
+                <li><a href="sehirler/izmir-nakliyat.html">İzmir</a></li>
+                <li><a href="sehirler/antalya-nakliyat.html">Antalya</a></li>
+                <li><a href="sehirler/bursa-nakliyat.html">Bursa</a></li>
+            </ul>
+        </li>
+        <li class="mobile-nav-has-sub">
+            <span>Hakkımızda</span>
+            <input type="checkbox" class="nav-sub-toggle" id="mob-hakkimizda">
+            <label for="mob-hakkimizda" class="mobile-sub-toggle"></label>
+            <ul class="mobile-sub-nav">
+                <li><a href="join-us.html">Bize Katılın</a></li>
+            </ul>
+        </li>
+    </ul>
+</div>
+
+<!-- Hero -->
+<section class="hero">
+    <div class="hero-content">
+        <h1 class="hero-title">Tüm Nakliye İhtiyaçlarınız İçin Tek Bir Uygulama – Hızlı, Ucuz ve Güvenli Nakliyat</h1>
+        <p class="hero-subtitle">Türkiye'nin en hızlı büyüyen nakliyat platformu. Şehir içi teslimattan şehirler arası nakliyata, ev taşımadan ofis taşımaya kadar 7/24 hizmet. 10 saniyede şoför, %15-30 daha uygun, GPS takip, tam sigorta.</p>
+        <div class="hero-cta">
+            <a href="gonderici.html" class="hero-btn hero-btn-primary">Qmove Yük Sahibi</a>
+            <a href="sofor-ol.html" class="hero-btn hero-btn-secondary">Qmove Şoför</a>
+        </div>
+    </div>
+</section>
+
+<!-- Ana Hizmetler -->
+<section class="services" id="hizmetler">
+    <div class="container">
+        <h2 class="section-title text-center">Ana Hizmetler</h2>
+        <p class="section-subtitle text-center">İhtiyacınıza uygun nakliyat çözümlerimiz</p>
+        <div class="services-grid">
+            <a href="hizmetler/sehir-ici-nakliyat.html" class="service-box">
+                <span class="service-box-icon">🚚</span>
+                <h3>Şehir İçi Teslimat</h3>
+                <p class="service-title-cn">同城货运</p>
+                <p class="service-desc">Şehrinizde Hızlı ve Güvenli Aynı Gün Teslimat</p>
+                <p class="service-desc-cn">您城市内的快速安全配送</p>
+                <span class="service-link">Detaylı Bilgi →</span>
+            </a>
+            <a href="hizmetler/evden-eve-nakliyat.html" class="service-box">
+                <span class="service-box-icon">🏠</span>
+                <h3>Evden Eve Nakliyat</h3>
+                <p class="service-title-cn">家庭搬家</p>
+                <p class="service-desc">Stresiz ve Güvenli Taşıma, Sigortalı ve Profesyonel</p>
+                <p class="service-desc-cn">无压力且安全的家庭搬家服务</p>
+                <span class="service-link">Detaylı Bilgi →</span>
+            </a>
+            <a href="hizmetler/sehirler-arasi-nakliyat.html" class="service-box">
+                <span class="service-box-icon">🗺️</span>
+                <h3>Şehirler Arası Nakliyat</h3>
+                <p class="service-title-cn">跨城运输</p>
+                <p class="service-desc">Türkiye Geneli 81 ile Güvenli Teslimat</p>
+                <p class="service-desc-cn">全土耳其安全的跨城运输</p>
+                <span class="service-link">Detaylı Bilgi →</span>
+            </a>
+            <a href="hizmetler/parca-yuk-nakliyati.html" class="service-box">
+                <span class="service-box-icon">📦</span>
+                <h3>Parça Yük ve Kısmi Yük</h3>
+                <p class="service-title-cn">零担货运</p>
+                <p class="service-desc">Az Yükünüzü Bile Ekonomik Fiyata Taşıyın</p>
+                <p class="service-desc-cn">少量货物也经济价格运输</p>
+                <span class="service-link">Detaylı Bilgi →</span>
+            </a>
+            <a href="hizmetler/ofis-tasima.html" class="service-box">
+                <span class="service-box-icon">🏢</span>
+                <h3>İş Yeri ve Ofis Taşıma</h3>
+                <p class="service-title-cn">办公室搬迁</p>
+                <p class="service-desc">Minimal Kesinti ile Hızlı Ofis Taşıma</p>
+                <p class="service-desc-cn">最小中断的快速办公室搬迁</p>
+                <span class="service-link">Detaylı Bilgi →</span>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- Neden Qmove -->
+<section class="why-us" id="neden">
+    <div class="container">
+        <h2 class="section-title text-center">Neden Qmove Kullanmalısınız?</h2>
+        <p class="section-subtitle text-center">Qmove, Türkiye'nin en hızlı büyüyen nakliyat platformudur. Milyonlarca başarılı taşıma ile kullanıcılarımızın güvenini kazandık.</p>
+        <div class="features-grid">
+            <div class="feature-card">
+                <span class="feature-icon">💰</span>
+                <div>
+                    <h3>%15-30 Daha Uygun Fiyat</h3>
+                    <p class="feature-desc">Geleneksel nakliyata göre %15-30 daha uygun. Gizli ücret yok.</p>
+                    <p class="feature-desc-cn">低价货运（比传统运输便宜15%-30%），无隐藏费用</p>
+                </div>
+            </div>
+            <div class="feature-card">
+                <span class="feature-icon">🚛</span>
+                <div>
+                    <h3>Geniş Araç Yelpazesi</h3>
+                    <p class="feature-desc">Motosikletten 17 metrelik kamyonlara kadar her türlü yük için uygun araç.</p>
+                    <p class="feature-desc-cn">丰富车型选择（摩托车–17米卡车）</p>
+                </div>
+            </div>
+            <div class="feature-card">
+                <span class="feature-icon">✅</span>
+                <div>
+                    <h3>Güvenli ve Sigortalı Taşıma</h3>
+                    <p class="feature-desc">Profesyonel şoförler, GPS takip, tam sigorta.</p>
+                    <p class="feature-desc-cn">专业司机经过培训，确保货物安全送达</p>
+                </div>
+            </div>
+            <div class="feature-card">
+                <span class="feature-icon">⚡</span>
+                <div>
+                    <h3>10 Saniyede Şoför Eşleştirme</h3>
+                    <p class="feature-desc">7/24 araç hazır. Anında en yakın şoförü eşleştirir.</p>
+                    <p class="feature-desc-cn">365天24小时随时有车</p>
+                </div>
+            </div>
+            <div class="feature-card">
+                <span class="feature-icon">📍</span>
+                <div>
+                    <h3>Canlı Takip</h3>
+                    <p class="feature-desc">GPS takip sistemi ile yükünüzü anlık izleyin.</p>
+                    <p class="feature-desc-cn">GPS实时追踪</p>
+                </div>
+            </div>
+            <div class="feature-card">
+                <span class="feature-icon">📞</span>
+                <div>
+                    <h3>7/24 Destek</h3>
+                    <p class="feature-desc">7/24 müşteri desteği ile tüm sorularınızı yanıtlıyoruz.</p>
+                    <p class="feature-desc-cn">全天候支持</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Hizmet Bölgeleri -->
+<section class="coverage" id="bolgeler">
+    <div class="container">
+        <h2 class="section-title text-center">Hizmet Bölgeleri</h2>
+        <p class="section-subtitle text-center">Türkiye Geneli Nakliyat Hizmeti – 81 İl Kapsamında</p>
+        <div class="coverage-grid">
+            <div class="coverage-card"><h3>Marmara Bölgesi</h3><p class="coverage-cities">İstanbul, Bursa, Edirne, Kocaeli</p><span class="coverage-services">Şehir içi + Şehirler arası</span></div>
+            <div class="coverage-card"><h3>İç Anadolu Bölgesi</h3><p class="coverage-cities">Ankara, Konya, Eskişehir, Kayseri</p><span class="coverage-services">Şehir içi + Şehirler arası</span></div>
+            <div class="coverage-card"><h3>Ege Bölgesi</h3><p class="coverage-cities">İzmir, Aydın, Denizli, Manisa</p><span class="coverage-services">Şehir içi + Şehirler arası</span></div>
+            <div class="coverage-card"><h3>Akdeniz Bölgesi</h3><p class="coverage-cities">Antalya, Mersin, Adana, Hatay</p><span class="coverage-services">Şehir içi + Şehirler arası</span></div>
+            <div class="coverage-card"><h3>Güneydoğu Anadolu</h3><p class="coverage-cities">Gaziantep, Diyarbakır, Şanlıurfa</p><span class="coverage-services">Şehirler arası</span></div>
+            <div class="coverage-card"><h3>Karadeniz Bölgesi</h3><p class="coverage-cities">Trabzon, Samsun, Ordu</p><span class="coverage-services">Şehirler arası</span></div>
+        </div>
+    </div>
+</section>
+
+<!-- Nasıl Çalışır -->
+<section class="how-it-works" id="nasil">
+    <div class="container">
+        <h2 class="section-title text-center">Qmove ile Nakliye Nasıl Çalışır?</h2>
+        <div class="steps-container">
+            <div class="step-card"><div class="step-number">1</div><h3>İhtiyacınızı Belirleyin</h3><p class="step-desc">确定您的需求</p></div>
+            <div class="step-card"><div class="step-number">2</div><h3>Konum ve Eşya Bilgilerini Girin</h3><p class="step-desc">输入位置和货物信息</p></div>
+            <div class="step-card"><div class="step-number">3</div><h3>Şoför Tekliflerini Karşılaştırın</h3><p class="step-desc">比较司机报价</p></div>
+            <div class="step-card"><div class="step-number">4</div><h3>Hemen Rezervasyon Yapın</h3><p class="step-desc">立即预约</p></div>
+            <div class="step-card"><div class="step-number">5</div><h3>Canlı Takip ile İzleyin</h3><p class="step-desc">实时追踪</p></div>
+        </div>
+        <div class="price-calc-cta">
+            <h3>Nakliyat Fiyatları Nasıl Hesaplanır?</h3>
+            <p>Qmove ile anında nakliyat teklifi alın. Platformumuz, size en uygun fiyatı anında hesaplar. Kendi fiyatlandırma sistemimizle, güvenli ve hızlı eşleme.</p>
+            <a href="fiyat-hesapla.html" class="btn btn-primary btn-lg">Anında Teklif Al →</a>
+        </div>
+    </div>
+</section>
+
+<!-- SSS -->
+<section class="faq" id="sss">
+    <div class="container">
+        <h2 class="section-title text-center">Qmove Hakkında Sıkça Sorulan Sorular</h2>
+        <div class="faq-list">
+            <div class="faq-item"><button class="faq-question"><span>Qmove hangi bölgelerde hizmet veriyor?</span><span class="faq-icon">+</span></button><div class="faq-answer"><p>Türkiye genelinde 81 ilde, ayrıca Endonezya, BAE ve Mısır'da hizmet sunuyoruz.</p></div></div>
+            <div class="faq-item"><button class="faq-question"><span>Nakliye ücreti ne kadar?</span><span class="faq-icon">+</span></button><div class="faq-answer"><p>Şehir içi 150 ₺'den başlayan fiyatlarla, şehirler arası mesafeye göre değişir. <a href="fiyat-hesapla.html">Ücretsiz fiyat hesaplama</a> için tıklayın.</p></div></div>
+            <div class="faq-item"><button class="faq-question"><span>Şoför eşleştirme ne kadar sürer?</span><span class="faq-icon">+</span></button><div class="faq-answer"><p>Ortalama 10 saniye içinde şoför eşleştirmesi yapıyoruz. 7/24 araç hazır.</p></div></div>
+            <div class="faq-item"><button class="faq-question"><span>Eşyalar sigortalı mı?</span><span class="faq-icon">+</span></button><div class="faq-answer"><p>Evet, tüm taşımalar tam sigorta kapsamındadır. Eşyalarınız güvence altındadır.</p></div></div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+    <div class="container">
+        <h2>Hemen Nakliye Hizmeti Alın</h2>
+        <p>Türkiye'nin en hızlı büyüyen nakliyat platformu ile tanışın</p>
+        <div class="cta-buttons">
+            <a href="fiyat-hesapla.html" class="btn btn-primary btn-lg">Teklif Al</a>
+            <a href="gonderici.html" class="btn btn-secondary btn-lg" style="background:#fff;color:var(--primary);">Gönderici Ol</a>
+            <a href="sofor-ol.html" class="btn btn-outline btn-lg">Şoför Ol</a>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col"><h3>Qmove</h3><p>Türkiye'nin en hızlı büyüyen nakliyat platformu. Güvenli, hızlı ve uygun fiyatlı nakliyat çözümleri.</p><div class="social-links"><a href="#">f</a><a href="#">t</a><a href="#">i</a><a href="#">in</a></div></div>
+            <div class="footer-col"><h3>Hizmetler</h3><ul>
+                <li><a href="hizmetler/sehir-ici-nakliyat.html">Şehir İçi Teslimat</a></li>
+                <li><a href="hizmetler/evden-eve-nakliyat.html">Evden Eve Nakliyat</a></li>
+                <li><a href="sehirler-arasi-nakliyat.html">Şehirler Arası Nakliyat</a></li>
+                <li><a href="hizmetler/parca-yuk-nakliyati.html">Parça Yük Taşıma</a></li>
+                <li><a href="hizmetler/ofis-tasima.html">Ofis Taşıma</a></li>
+            </ul></div>
+            <div class="footer-col"><h3>Popüler Şehirler</h3><ul>
+                <li><a href="sehirler/istanbul-nakliyat.html">İstanbul Nakliyat</a></li>
+                <li><a href="sehirler/ankara-nakliyat.html">Ankara Nakliyat</a></li>
+                <li><a href="sehirler/izmir-nakliyat.html">İzmir Nakliyat</a></li>
+                <li><a href="sehirler/antalya-nakliyat.html">Antalya Nakliyat</a></li>
+                <li><a href="sehirler/bursa-nakliyat.html">Bursa Nakliyat</a></li>
+            </ul></div>
+            <div class="footer-col"><h3>Kurumsal</h3><ul>
+                <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                <li><a href="join-us.html">Bize Katılın</a></li>
+                <li><a href="sofor-ol.html">Şoför Ol</a></li>
+            </ul></div>
+            <div class="footer-col"><h3>İletişim</h3><ul>
+                <li>📞 +90 850 123 45 67</li>
+                <li>📧 info@qmove.com</li>
+                <li>📍 İstanbul, Türkiye</li>
+            </ul></div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Qmove. Tüm hakları saklıdır.</p>
+            <div class="footer-links"><a href="#">Gizlilik Politikası</a><a href="#">Kullanım Şartları</a></div>
+        </div>
+    </div>
+</footer>
+
+<a href="https://wa.me/908501234567" class="whatsapp-float" aria-label="WhatsApp ile İletişime Geçin">
+    <svg width="30" height="30" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12.017 21.73c-1.696 0-3.362-.46-4.807-1.304L2.146 22.145l1.719-4.063c-.94-1.508-1.446-3.24-1.446-5.033 0-5.292 4.272-9.588 9.525-9.588 2.543 0 4.93.99 6.724 2.784a9.443 9.443 0 012.782 6.722c0 5.292-4.272 9.588-9.525 9.588zm0-16.862c-4.053 0-7.35 3.298-7.35 7.35 0 1.393.389 2.708 1.064 3.837l-.695 2.637 2.666-.678c1.1.593 2.32.907 3.57.907 4.053 0 7.35-3.298 7.35-7.35 0-1.964-.767-3.81-2.16-5.203a7.28 7.28 0 00-5.186-2.152l.251-.249z"/></svg>
+</a>
+
+<script src="js/mobile-menu.js"></script>
+</body>
+</html>

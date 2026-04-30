@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>Join Us | Qmove - Bize Katılın</title>
+    <meta name="description" content="Qmove ailesine katılın. Nakliyat sektöründe kariyer fırsatları, sürücü başvuruları ve iş ilanları.">
+    <meta name="keywords" content="qmove iş ilanları, nakliyat işi, sürücü iş ilanı, lojistik kariyer, qmove bize katılın">
+    
+    <!-- Canonical -->
+    <link rel="canonical" href="https://qmove.com/join-us">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <span class="logo-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="40" height="40" rx="8" fill="#1a7344"/>
+                            <path d="M12 12h16v16H12z" stroke="white" stroke-width="2"/>
+                            <path d="M20 12v16M12 20h16" stroke="white" stroke-width="2"/>
+                        </svg>
+                    </span>
+                    <span class="logo-text">Qmove</span>
+                </a>
+                
+                <nav class="nav" id="mainNav">
+                    <ul class="nav-list">
+                        <li><a href="index.html" class="nav-link">Ana Sayfa</a></li>
+                        <li><a href="gonderici.html" class="nav-link">Gönderici</a></li>
+                        <li><a href="sofor-ol.html" class="nav-link">Şoför Ol</a></li>
+                        <li><a href="fiyat-hesapla.html" class="nav-link">Fiyat Hesapla</a></li>
+                        <li>
+                            <a href="hizmetler/evden-eve-nakliyat.html" class="nav-link nav-dropdown-trigger">Hizmetler</a>
+                            <input type="checkbox" class="nav-sub-toggle" id="nav-hizmetler">
+                            <label for="nav-hizmetler" class="nav-submenu-trigger"></label>
+                            <div class="nav-submenu hizmetler-sub">
+                                <a href="hizmetler/evden-eve-nakliyat.html">Evden Eve Nakliyat</a>
+                                <a href="hizmetler/sehir-ici-nakliyat.html">Şehir İçi Nakliyat</a>
+                                <a href="hizmetler/sehirler-arasi-nakliyat.html">Şehirler Arası Nakliyat</a>
+                                <a href="hizmetler/parca-yuk-nakliyati.html">Parça Yük Nakliyatı</a>
+                                <a href="hizmetler/ofis-tasima.html">Ofis Taşıma</a>
+                            </div>
+                        </li>
+                        <li>
+                            <a href="sehirler/" class="nav-link nav-dropdown-trigger">Şehirler</a>
+                            <input type="checkbox" class="nav-sub-toggle" id="nav-sehirler">
+                            <label for="nav-sehirler" class="nav-submenu-trigger"></label>
+                            <div class="nav-submenu sehirler-sub">
+                                <a href="sehirler/">Tüm Şehirler</a>
+                                <a href="sehirler/istanbul-nakliyat.html">İstanbul</a>
+                                <a href="sehirler/ankara-nakliyat.html">Ankara</a>
+                                <a href="sehirler/izmir-nakliyat.html">İzmir</a>
+                                <a href="sehirler/antalya-nakliyat.html">Antalya</a>
+                                <a href="sehirler/bursa-nakliyat.html">Bursa</a>
+                            </div>
+                        </li>
+                        <li>
+                            <a href="hakkimizda.html" class="nav-link nav-dropdown-trigger">Hakkımızda</a>
+                            <input type="checkbox" class="nav-sub-toggle" id="nav-hakkimizda">
+                            <label for="nav-hakkimizda" class="nav-submenu-trigger"></label>
+                            <div class="nav-submenu hakkimizda-sub">
+                                <a href="join-us.html" class="nav-link active">Bize Katılın</a>
+                            </div>
+                        </li>
+                    </ul>
+                </nav>
+
+                <div class="header-actions">
+                    <a href="fiyat-hesapla.html" class="btn btn-primary">Fiyat Hesapla</a>
+                    <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menü">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+<!-- Mobile Nav Overlay -->
+<div class="mobile-nav-overlay" id="mobileNavOverlay">
+    <button class="mobile-nav-close" id="mobileNavClose">×</button>
+    <ul class="mobile-nav-list">
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="gonderici.html">Gönderici</a></li>
+        <li><a href="sofor-ol.html">Şoför Ol</a></li>
+        <li><a href="fiyat-hesapla.html">Fiyat Hesapla</a></li>
+        <li class="mobile-nav-has-sub">
+            <span>Hizmetler</span>
+            <input type="checkbox" class="nav-sub-toggle" id="mob-hizmetler">
+            <label for="mob-hizmetler" class="mobile-sub-toggle"></label>
+            <ul class="mobile-sub-nav">
+                <li><a href="hizmetler/evden-eve-nakliyat.html">Evden Eve Nakliyat</a></li>
+                <li><a href="hizmetler/sehir-ici-nakliyat.html">Şehir İçi Nakliyat</a></li>
+                <li><a href="hizmetler/sehirler-arasi-nakliyat.html">Şehirler Arası Nakliyat</a></li>
+                <li><a href="hizmetler/parca-yuk-nakliyati.html">Parça Yük Nakliyatı</a></li>
+                <li><a href="hizmetler/ofis-tasima.html">Ofis Taşıma</a></li>
+            </ul>
+        </li>
+        <li class="mobile-nav-has-sub">
+            <span>Şehirler</span>
+            <input type="checkbox" class="nav-sub-toggle" id="mob-sehirler">
+            <label for="mob-sehirler" class="mobile-sub-toggle"></label>
+            <ul class="mobile-sub-nav">
+                <li><a href="sehirler/">Tüm Şehirler</a></li>
+                <li><a href="sehirler/istanbul-nakliyat.html">İstanbul</a></li>
+                <li><a href="sehirler/ankara-nakliyat.html">Ankara</a></li>
+                <li><a href="sehirler/izmir-nakliyat.html">İzmir</a></li>
+                <li><a href="sehirler/antalya-nakliyat.html">Antalya</a></li>
+                <li><a href="sehirler/bursa-nakliyat.html">Bursa</a></li>
+            </ul>
+        </li>
+        <li class="mobile-nav-has-sub">
+            <span>Hakkımızda</span>
+            <input type="checkbox" class="nav-sub-toggle" id="mob-hakkimizda">
+            <label for="mob-hakkimizda" class="mobile-sub-toggle"></label>
+            <ul class="mobile-sub-nav">
+                <li><a href="join-us.html">Bize Katılın</a></li>
+            </ul>
+        </li>
+    </ul>
+</div>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>Bize Katılın</h1>
+            <p>Qmove ailesinde kariyer fırsatları</p>
+        </div>
+    </section>
+
+    <!-- Join Us Content -->
+    <section class="section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text">
+                    <h2 class="section-title">Qmove Ailesine Katılın</h2>
+                    <p class="section-subtitle">Nakliyat ve lojistik sektöründe kariyer fırsatı</p>
+                    
+                    <p>Qmove olarak, büyüyen ekibimize yeni üyeler katmaya devam ediyoruz. İster sürücü olun, ister ofis ekibimizde yer alın, sizin için bir pozisyonumuz var.</p>
+                    
+                    <h3>Açık Pozisyonlar</h3>
+                    <ul class="feature-list">
+                        <li>
+                            <span class="feature-icon">🚛</span>
+                            <div>
+                                <strong>Sürücü / Nakliyat Personeli</strong>
+                                <p>Şehir içi ve şehirler arası nakliyat</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="feature-icon">📞</span>
+                            <div>
+                                <strong>Müşteri Temsilcisi</strong>
+                                <p>7/24 müşteri destek hattı</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="feature-icon">💻</span>
+                            <div>
+                                <strong>Yazılımcı / Teknoloji</strong>
+                                <p>Platform geliştirme ekibi</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="feature-icon">📦</span>
+                            <div>
+                                <strong>Paketleme Uzmanı</strong>
+                                <p>Evden eve nakliyat paketleme</p>
+                            </div>
+                        </li>
+                    </ul>
+                    
+                    <div class="cta-buttons">
+                        <a href="sofor-ol.html" class="btn btn-primary">Sürücü Ol</a>
+                        <a href="mailto:hr@qmove.com" class="btn btn-secondary">HR ile İletişime Geç</a>
+                    </div>
+                </div>
+                
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?w=600&q=80" alt="Join Us">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Employee Benefits -->
+    <section class="section bg-light">
+        <div class="container">
+            <h2 class="section-title text-center">Çalışma Avantajları</h2>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">💰</div>
+                    <h3>Rekabetçi Maaş</h3>
+                    <p>Sektörün üzerinde maaş ve prim imkanı</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">📅</div>
+                    <h3>Esnek Çalışma</h3>
+                    <p>Esnek çalışma saatleri ve uzaktan çalışma</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">🎓</div>
+                    <h3>Eğitim ve Gelişim</h3>
+                    <p>Sürekli eğitim ve kariyer gelişim imkanı</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">🏥</div>
+                    <h3>Sosyal Haklar</h3>
+                    <p>Sigorta, yemek ve ulaşım imkanları</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Application CTA -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Hemen Başvurun</h2>
+                <p>Qmove ailesine katılmak için hemen başvurun</p>
+                <div class="cta-buttons">
+                    <a href="sofor-ol.html" class="btn btn-primary btn-lg">Sürücü Başvurusu</a>
+                    <a href="mailto:hr@qmove.com" class="btn btn-secondary btn-lg">HR ile İletişime Geç</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Qmove. Tüm hakları saklıdır.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/908501234567" class="whatsapp-float" aria-label="WhatsApp">💬</a>
+
+    <script src="js/mobile-menu.js"></script>
+</body>
+</html>

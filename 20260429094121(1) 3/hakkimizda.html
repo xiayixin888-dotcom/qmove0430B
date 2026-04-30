@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>Hakkımızda | Qmove - Türkiye'nin Nakliyat Platformu</title>
+    <meta name="description" content="Qmove hakkında bilgi edinin. Türkiye'nin en hızlı büyüyen nakliyat ve lojistik platformu olarak güvenilir hizmet sunuyoruz.">
+    <meta name="keywords" content="qmove hakkında, nakliyat platformu, lojistik şirketi, türkiye nakliyat">
+    
+    <!-- Canonical -->
+    <link rel="canonical" href="https://qmove.com/hakkimizda">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <span class="logo-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="40" height="40" rx="8" fill="#1a7344"/>
+                            <path d="M12 12h16v16H12z" stroke="white" stroke-width="2"/>
+                            <path d="M20 12v16M12 20h16" stroke="white" stroke-width="2"/>
+                        </svg>
+                    </span>
+                    <span class="logo-text">Qmove</span>
+                </a>
+                
+                <nav class="nav" id="mainNav">
+                    <ul class="nav-list">
+                        <li><a href="index.html" class="nav-link">Ana Sayfa</a></li>
+                        <li><a href="gonderici.html" class="nav-link">Gönderici</a></li>
+                        <li><a href="sofor-ol.html" class="nav-link">Şoför Ol</a></li>
+                        <li><a href="fiyat-hesapla.html" class="nav-link">Fiyat Hesapla</a></li>
+                        <li>
+                            <a href="hizmetler/evden-eve-nakliyat.html" class="nav-link nav-dropdown-trigger">Hizmetler</a>
+                            <input type="checkbox" class="nav-sub-toggle" id="nav-hizmetler">
+                            <label for="nav-hizmetler" class="nav-submenu-trigger"></label>
+                            <div class="nav-submenu hizmetler-sub">
+                                <a href="hizmetler/evden-eve-nakliyat.html">Evden Eve Nakliyat</a>
+                                <a href="hizmetler/sehir-ici-nakliyat.html">Şehir İçi Nakliyat</a>
+                                <a href="hizmetler/sehirler-arasi-nakliyat.html">Şehirler Arası Nakliyat</a>
+                                <a href="hizmetler/parca-yuk-nakliyati.html">Parça Yük Nakliyatı</a>
+                                <a href="hizmetler/ofis-tasima.html">Ofis Taşıma</a>
+                            </div>
+                        </li>
+                        <li>
+                            <a href="sehirler/" class="nav-link nav-dropdown-trigger">Şehirler</a>
+                            <input type="checkbox" class="nav-sub-toggle" id="nav-sehirler">
+                            <label for="nav-sehirler" class="nav-submenu-trigger"></label>
+                            <div class="nav-submenu sehirler-sub">
+                                <a href="sehirler/">Tüm Şehirler</a>
+                                <a href="sehirler/istanbul-nakliyat.html">İstanbul</a>
+                                <a href="sehirler/ankara-nakliyat.html">Ankara</a>
+                                <a href="sehirler/izmir-nakliyat.html">İzmir</a>
+                                <a href="sehirler/antalya-nakliyat.html">Antalya</a>
+                                <a href="sehirler/bursa-nakliyat.html">Bursa</a>
+                            </div>
+                        </li>
+                        <li>
+                            <a href="hakkimizda.html" class="nav-link active nav-dropdown-trigger">Hakkımızda</a>
+                            <input type="checkbox" class="nav-sub-toggle" id="nav-hakkimizda">
+                            <label for="nav-hakkimizda" class="nav-submenu-trigger"></label>
+                            <div class="nav-submenu hakkimizda-sub">
+                                <a href="join-us.html">Bize Katılın</a>
+                            </div>
+                        </li>
+                    </ul>
+                </nav>
+
+                <div class="header-actions">
+                    <a href="fiyat-hesapla.html" class="btn btn-primary">Fiyat Hesapla</a>
+                    <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menü">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+<!-- Mobile Nav Overlay -->
+<div class="mobile-nav-overlay" id="mobileNavOverlay">
+    <button class="mobile-nav-close" id="mobileNavClose">×</button>
+    <ul class="mobile-nav-list">
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="gonderici.html">Gönderici</a></li>
+        <li><a href="sofor-ol.html">Şoför Ol</a></li>
+        <li><a href="fiyat-hesapla.html">Fiyat Hesapla</a></li>
+        <li class="mobile-nav-has-sub">
+            <span>Hizmetler</span>
+            <input type="checkbox" class="nav-sub-toggle" id="mob-hizmetler">
+            <label for="mob-hizmetler" class="mobile-sub-toggle"></label>
+            <ul class="mobile-sub-nav">
+                <li><a href="hizmetler/evden-eve-nakliyat.html">Evden Eve Nakliyat</a></li>
+                <li><a href="hizmetler/sehir-ici-nakliyat.html">Şehir İçi Nakliyat</a></li>
+                <li><a href="hizmetler/sehirler-arasi-nakliyat.html">Şehirler Arası Nakliyat</a></li>
+                <li><a href="hizmetler/parca-yuk-nakliyati.html">Parça Yük Nakliyatı</a></li>
+                <li><a href="hizmetler/ofis-tasima.html">Ofis Taşıma</a></li>
+            </ul>
+        </li>
+        <li class="mobile-nav-has-sub">
+            <span>Şehirler</span>
+            <input type="checkbox" class="nav-sub-toggle" id="mob-sehirler">
+            <label for="mob-sehirler" class="mobile-sub-toggle"></label>
+            <ul class="mobile-sub-nav">
+                <li><a href="sehirler/">Tüm Şehirler</a></li>
+                <li><a href="sehirler/istanbul-nakliyat.html">İstanbul</a></li>
+                <li><a href="sehirler/ankara-nakliyat.html">Ankara</a></li>
+                <li><a href="sehirler/izmir-nakliyat.html">İzmir</a></li>
+                <li><a href="sehirler/antalya-nakliyat.html">Antalya</a></li>
+                <li><a href="sehirler/bursa-nakliyat.html">Bursa</a></li>
+            </ul>
+        </li>
+        <li class="mobile-nav-has-sub">
+            <span>Hakkımızda</span>
+            <input type="checkbox" class="nav-sub-toggle" id="mob-hakkimizda">
+            <label for="mob-hakkimizda" class="mobile-sub-toggle"></label>
+            <ul class="mobile-sub-nav">
+                <li><a href="join-us.html">Bize Katılın</a></li>
+            </ul>
+        </li>
+    </ul>
+</div>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>Hakkımızda</h1>
+            <p>Türkiye'nin en hızlı büyüyen nakliyat platformu</p>
+        </div>
+    </section>
+
+    <!-- About Content -->
+    <section class="section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text">
+                    <h2 class="section-title">Qmove Kimdir?</h2>
+                    <p class="section-subtitle">Nakliyat sektöründe yenilikçi çözümler</p>
+                    
+                    <p>Qmove, 2020 yılında kurulan ve Türkiye'nin önde gelen nakliyat ve lojistik platformlarından biridir. Teknoloji odaklı yaklaşımımızla, nakliyat hizmetlerini daha erişilebilir, güvenilir ve uygun fiyatlı hale getiriyoruz.</p>
+                    
+                    <p>Misyonumuz, nakliyat ve taşımacılık sektörünü dönüştürmek ve müşterilerimize en iyi deneyimi sunmaktır. Deneyimli ekibimiz ve geniş hizmet ağımızla, Türkiye'nin her yerinde yanınızdayız.</p>
+                    
+                    <h3>Değerlerimiz</h3>
+                    <ul class="feature-list">
+                        <li>
+                            <span class="feature-icon">🎯</span>
+                            <div>
+                                <strong>Müşteri Odaklılık</strong>
+                                <p>Müşteri memnuniyeti her şeyin önünde</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="feature-icon">💎</span>
+                            <div>
+                                <strong>Güvenilirlik</strong>
+                                <p>Şeffaf ve dürüst hizmet anlayışı</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="feature-icon">🚀</span>
+                            <div>
+                                <strong>Yenilikçilik</strong>
+                                <p>Sürekli gelişen teknoloji</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1566576912321-d58cdc9a6875?w=600&q=80" alt="Qmove Hakkında">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="section bg-light">
+        <div class="container">
+            <h2 class="section-title text-center">Qmove Rakamlarla</h2>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🏆</div>
+                    <h3>5+ Yıl</h3>
+                    <p>Sektör deneyimi</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">👥</div>
+                    <h3>10,000+</h3>
+                    <p>Mutlu müşteri</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">🚛</div>
+                    <h3>500+</h3>
+                    <p>Araç filomuz</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">📍</div>
+                    <h3>81</h3>
+                    <p>İl kapsamı</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team / Partners -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title text-center">Neden Qmove?</h2>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">✅</div>
+                    <h3>Lisanslı ve Sigortalı</h3>
+                    <p>Tüm hizmetlerimiz lisanslı ve sigortalıdır</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">⏰</div>
+                    <h3>7/24 Destek</h3>
+                    <p>Her zaman ulaşılabilir müşteri desteği</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">💰</div>
+                    <h3>Şeffaf Fiyatlandırma</h3>
+                    <p>Gizli maliyet yok, net fiyatlar</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <h3>Kolay Kullanım</h3>
+                    <p>Online rezervasyon ve takip</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Qmove Ailesine Katılın</h2>
+                <p>Güvenilir nakliyat hizmeti için bizimle iletişime geçin</p>
+                <div class="cta-buttons">
+                    <a href="fiyat-hesapla.html" class="btn btn-primary btn-lg">Fiyat Hesapla</a>
+                    <a href="join-us.html" class="btn btn-secondary btn-lg">Bize Katılın</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Qmove</h3>
+                    <p>Türkiye'nin nakliyat platformu.</p>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>İletişim</h3>
+                    <ul>
+                        <li>📞 +90 850 123 45 67</li>
+                        <li>📧 info@qmove.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Qmove. Tüm hakları saklıdır.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/908501234567" class="whatsapp-float" aria-label="WhatsApp">💬</a>
+
+    <script src="js/mobile-menu.js"></script>
+</body>
+</html>

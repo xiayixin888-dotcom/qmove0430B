@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>Gönderici Ol | Qmove - Eşya ve Yük Gönderin</title>
+    <meta name="description" content="Qmove ile eşya ve yüklerinizi güvenle gönderin. Evden eve nakliyat, parsiyel yük, şehir içi ve şehirler arası taşımacılık. Hemen teklif alın!">
+    <meta name="keywords" content="gönderici, nakliyat, eşya gönderme, yük gönderme, parsiyel yük, kamyonet kiralama, nakliye, taşımacılık">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Gönderici Ol | Qmove - Eşya ve Yük Gönderin">
+    <meta property="og:description" content="Qmove ile eşya ve yüklerinizi güvenle gönderin. Evden eve nakliyat, parsiyel yük, şehir içi ve şehirler arası taşımacılık.">
+    <meta property="og:url" content="https://qmove.com/gonderici">
+    <meta property="og:type" content="website">
+    
+    <!-- Canonical -->
+    <link rel="canonical" href="https://qmove.com/gonderici">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="favicon.png">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <span class="logo-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="40" height="40" rx="8" fill="#1a7344"/>
+                            <path d="M12 12h16v16H12z" stroke="white" stroke-width="2"/>
+                            <path d="M20 12v16M12 20h16" stroke="white" stroke-width="2"/>
+                        </svg>
+                    </span>
+                    <span class="logo-text">Qmove</span>
+                </a>
+                
+                <nav class="nav" id="mainNav">
+                    <ul class="nav-list">
+                        <li><a href="index.html" class="nav-link">Ana Sayfa</a></li>
+                        <li><a href="gonderici.html" class="nav-link active">Gönderici</a></li>
+                        <li><a href="sofor-ol.html" class="nav-link">Şoför Ol</a></li>
+                        <li><a href="fiyat-hesapla.html" class="nav-link">Fiyat Hesapla</a></li>
+                        <li>
+                            <a href="hizmetler/evden-eve-nakliyat.html" class="nav-link nav-dropdown-trigger">Hizmetler</a>
+                            <input type="checkbox" class="nav-sub-toggle" id="nav-hizmetler">
+                            <label for="nav-hizmetler" class="nav-submenu-trigger"></label>
+                            <div class="nav-submenu hizmetler-sub">
+                                <a href="hizmetler/evden-eve-nakliyat.html">Evden Eve Nakliyat</a>
+                                <a href="hizmetler/sehir-ici-nakliyat.html">Şehir İçi Nakliyat</a>
+                                <a href="hizmetler/sehirler-arasi-nakliyat.html">Şehirler Arası Nakliyat</a>
+                                <a href="hizmetler/parca-yuk-nakliyati.html">Parça Yük Nakliyatı</a>
+                                <a href="hizmetler/ofis-tasima.html">Ofis Taşıma</a>
+                            </div>
+                        </li>
+                        <li>
+                            <a href="sehirler/" class="nav-link nav-dropdown-trigger">Şehirler</a>
+                            <input type="checkbox" class="nav-sub-toggle" id="nav-sehirler">
+                            <label for="nav-sehirler" class="nav-submenu-trigger"></label>
+                            <div class="nav-submenu sehirler-sub">
+                                <a href="sehirler/">Tüm Şehirler</a>
+                                <a href="sehirler/istanbul-nakliyat.html">İstanbul</a>
+                                <a href="sehirler/ankara-nakliyat.html">Ankara</a>
+                                <a href="sehirler/izmir-nakliyat.html">İzmir</a>
+                                <a href="sehirler/antalya-nakliyat.html">Antalya</a>
+                                <a href="sehirler/bursa-nakliyat.html">Bursa</a>
+                            </div>
+                        </li>
+                        <li>
+                            <a href="hakkimizda.html" class="nav-link nav-dropdown-trigger">Hakkımızda</a>
+                            <input type="checkbox" class="nav-sub-toggle" id="nav-hakkimizda">
+                            <label for="nav-hakkimizda" class="nav-submenu-trigger"></label>
+                            <div class="nav-submenu hakkimizda-sub">
+                                <a href="join-us.html">Bize Katılın</a>
+                            </div>
+                        </li>
+                    </ul>
+                </nav>
+
+                <div class="header-actions">
+                    <a href="fiyat-hesapla.html" class="btn btn-primary">Fiyat Hesapla</a>
+                    <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menü">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+<!-- Mobile Nav Overlay -->
+<div class="mobile-nav-overlay" id="mobileNavOverlay">
+    <button class="mobile-nav-close" id="mobileNavClose">×</button>
+    <ul class="mobile-nav-list">
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="gonderici.html">Gönderici</a></li>
+        <li><a href="sofor-ol.html">Şoför Ol</a></li>
+        <li><a href="fiyat-hesapla.html">Fiyat Hesapla</a></li>
+        <li class="mobile-nav-has-sub">
+            <span>Hizmetler</span>
+            <input type="checkbox" class="nav-sub-toggle" id="mob-hizmetler">
+            <label for="mob-hizmetler" class="mobile-sub-toggle"></label>
+            <ul class="mobile-sub-nav">
+                <li><a href="hizmetler/evden-eve-nakliyat.html">Evden Eve Nakliyat</a></li>
+                <li><a href="hizmetler/sehir-ici-nakliyat.html">Şehir İçi Nakliyat</a></li>
+                <li><a href="hizmetler/sehirler-arasi-nakliyat.html">Şehirler Arası Nakliyat</a></li>
+                <li><a href="hizmetler/parca-yuk-nakliyati.html">Parça Yük Nakliyatı</a></li>
+                <li><a href="hizmetler/ofis-tasima.html">Ofis Taşıma</a></li>
+            </ul>
+        </li>
+        <li class="mobile-nav-has-sub">
+            <span>Şehirler</span>
+            <input type="checkbox" class="nav-sub-toggle" id="mob-sehirler">
+            <label for="mob-sehirler" class="mobile-sub-toggle"></label>
+            <ul class="mobile-sub-nav">
+                <li><a href="sehirler/">Tüm Şehirler</a></li>
+                <li><a href="sehirler/istanbul-nakliyat.html">İstanbul</a></li>
+                <li><a href="sehirler/ankara-nakliyat.html">Ankara</a></li>
+                <li><a href="sehirler/izmir-nakliyat.html">İzmir</a></li>
+                <li><a href="sehirler/antalya-nakliyat.html">Antalya</a></li>
+                <li><a href="sehirler/bursa-nakliyat.html">Bursa</a></li>
+            </ul>
+        </li>
+        <li class="mobile-nav-has-sub">
+            <span>Hakkımızda</span>
+            <input type="checkbox" class="nav-sub-toggle" id="mob-hakkimizda">
+            <label for="mob-hakkimizda" class="mobile-sub-toggle"></label>
+            <ul class="mobile-sub-nav">
+                <li><a href="join-us.html">Bize Katılın</a></li>
+            </ul>
+        </li>
+    </ul>
+</div>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>Gönderici Ol</h1>
+            <p>Eşya ve yüklerinizi güvenle gönderin</p>
+        </div>
+    </section>
+
+    <!-- Gönderici Bilgi -->
+    <section class="section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text">
+                    <h2 class="section-title">Neden Qmove ile Gönderim Yapmalısınız?</h2>
+                    <p class="section-subtitle">Güvenli, hızlı ve uygun fiyatlı gönderim çözümleri</p>
+                    
+                    <p>Qmove olarak, göndericiler için en iyi nakliyat ve taşımacılık deneyimini sunuyoruz. Eşyalarınızı güvenle göndermek için ihtiyacınız olan her şey burada.</p>
+                    
+                    <ul class="feature-list">
+                        <li>
+                            <span class="feature-icon">✅</span>
+                            <div>
+                                <strong>Sigortalı Gönderim</strong>
+                                <p>Tüm gönderileriniz sigorta kapsamındadır</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="feature-icon">⚡</span>
+                            <div>
+                                <strong>Hızlı Teslimat</strong>
+                                <p>Aynı gün teslimat imkanı</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="feature-icon">💰</span>
+                            <div>
+                                <strong>Uygun Fiyat</strong>
+                                <p>Rekabetçi fiyatlarla tasarruf edin</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="feature-icon">📍</span>
+                            <div>
+                                <strong>Canlı Takip</strong>
+                                <p>Eşyalarınızı anlık takip edin</p>
+                            </div>
+                        </li>
+                    </ul>
+                    
+                    <div class="cta-buttons">
+                        <a href="fiyat-hesapla.html" class="btn btn-primary">Fiyat Hesapla</a>
+                        <a href="tel:+908501234567" class="btn btn-secondary">Hemen Ara</a>
+                    </div>
+                </div>
+                
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?w=600&q=80" alt="Gönderici">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gönderim Türleri -->
+    <section class="section bg-light">
+        <div class="container">
+            <h2 class="section-title text-center">Gönderim Türleri</h2>
+            <p class="section-subtitle text-center">İhtiyacınıza uygun gönderim seçeneğini seçin</p>
+            
+            <div class="services-grid">
+                <a href="hizmetler/evden-eve-nakliyat.html" class="service-box">
+                    <div class="service-box-icon">🏠</div>
+                    <h3>Evden Eve Taşıma</h3>
+                    <p>Ev eşyalarınızı güvenle taşıyın</p>
+                </a>
+                
+                <a href="hizmetler/sehir-ici-nakliyat.html" class="service-box">
+                    <div class="service-box-icon">🚛</div>
+                    <h3>Şehir İçi Gönderim</h3>
+                    <p>Aynı şehir içinde hızlı teslimat</p>
+                </a>
+                
+                <a href="hizmetler/sehirler-arasi-nakliyat.html" class="service-box">
+                    <div class="service-box-icon">🚚</div>
+                    <h3>Şehirler Arası Gönderim</h3>
+                    <p>Türkiye'nin her yerine teslimat</p>
+                </a>
+                
+                <a href="hizmetler/parca-yuk-nakliyati.html" class="service-box">
+                    <div class="service-box-icon">📦</div>
+                    <h3>Parsiyel Yük</h3>
+                    <p>Küçük ve orta boyutlu yükler</p>
+                </a>
+                
+                <a href="hizmetler/ofis-tasima.html" class="service-box">
+                    <div class="service-box-icon">🏢</div>
+                    <h3>Ofis Taşıma</h3>
+                    <p>İş yeri ve ofis nakliyesi</p>
+                </a>
+                
+                <a href="fiyat-hesapla.html" class="service-box">
+                    <div class="service-box-icon">🧮</div>
+                    <h3>Fiyat Hesapla</h3>
+                    <p>Hemen teklif alın</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nasıl Çalışır -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title text-center">Nasıl Gönderim Yapılır?</h2>
+            <p class="section-subtitle text-center">4 basit adımda gönderiminizi tamamlayın</p>
+            
+            <div class="steps-container">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <h3>Kayıt Olun</h3>
+                    <p>Telefon veya online form ile gönderici kaydı oluşturun</p>
+                </div>
+                
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <h3>Teklif Alın</h3>
+                    <p>Gönderim detaylarını girin ve ücretsiz teklif alın</p>
+                </div>
+                
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <h3>Onaylayın</h3>
+                    <p>Size en uygun teklifi seçin ve onaylayın</p>
+                </div>
+                
+                <div class="step-card">
+                    <div class="step-number">4</div>
+                    <h3>Teslim Edin</h3>
+                    <p>Eşyalarınız kapınızdan alınsın ve güvenle teslim edilsin</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gönderim Avantajları -->
+    <section class="section bg-light">
+        <div class="container">
+            <h2 class="section-title text-center">Gönderim Avantajları</h2>
+            <p class="section-subtitle text-center">Qmove ile gönderim yapmanın faydaları</p>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🛡️</div>
+                    <h3>Güvenli Gönderim</h3>
+                    <p>Tüm gönderiler sigortalı ve güvence altında</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">📦</div>
+                    <h3>Paketleme Hizmeti</h3>
+                    <p>Profesyonel paketleme hizmeti seçeneği</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <h3>Mobil Uygulama</h3>
+                    <p>Mobil uygulamamız ile her yerden yönetim</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">💳</div>
+                    <h3>Esnek Ödeme</h3>
+                    <p>Nakit, kredi kartı ve havale seçenekleri</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">📞</div>
+                    <h3>7/24 Destek</h3>
+                    <p>Her zaman ulaşılabilir müşteri desteği</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">🏆</div>
+                    <h3>Kalite Garantisi</h3>
+                    <p>Kalite standartlarına uygun hizmet</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SSS -->
+    <section class="faq">
+        <div class="container">
+            <h2 class="section-title text-center">Sıkça Sorulan Sorular</h2>
+            <p class="section-subtitle text-center">Göndericilerin merak ettiği sorular</p>
+            
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Gönderim için ne kadar önceden başvurmalıyım?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Gönderiminiz için en az 24 saat önceden başvurmanızı öneririz. Acil gönderimler için aynı gün hizmeti de sunuyoruz.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Hangi eşyaları gönderebilirim?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Ev eşyaları, elektronik cihazlar, mobilyalar, tekstil ürünleri ve birçok farklı eşya türünü gönderebilirsiniz. Tehlikeli maddeler ve yasal kısıtlamalar olan eşyalar hariç tutulur.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Gönderim ücreti nasıl hesaplanır?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Ücret; mesafe, eşya ağırlığı, hacmi, paketleme ihtiyacı ve ek hizmetlere göre hesaplanır. Online formu doldurarak anında fiyat teklifi alabilirsiniz.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Eşyalarım hasar görürse ne olur?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Tüm gönderilerimiz sigorta kapsamındadır. Eşyalarınızda herhangi bir hasar oluşursa, hasar tutarı tazmin edilir.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Gönderimimi iptal edebilir miyim?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Evet, nakliyat başlamadan önce iptal edebilirsiniz. İptal koşulları için müşteri destek ekibimizle iletişime geçebilirsiniz.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Hemen Gönderim Yapın</h2>
+                <p>Ücretsiz fiyat teklifi için hemen başlayın</p>
+                <div class="cta-buttons">
+                    <a href="fiyat-hesapla.html" class="btn btn-primary btn-lg">Fiyat Hesapla</a>
+                    <a href="https://wa.me/908501234567" class="btn btn-whatsapp btn-lg">WhatsApp ile Ulaşın</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Qmove</h3>
+                    <p>Türkiye'nin en hızlı büyüyen nakliyat ve lojistik platformu.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">f</a>
+                        <a href="#" aria-label="Twitter">t</a>
+                        <a href="#" aria-label="Instagram">i</a>
+                        <a href="#" aria-label="LinkedIn">l</a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Hizmetler</h3>
+                    <ul>
+                        <li><a href="hizmetler/evden-eve-nakliyat.html">Evden Eve Nakliyat</a></li>
+                        <li><a href="hizmetler/sehir-ici-nakliyat.html">Şehir İçi Nakliyat</a></li>
+                        <li><a href="hizmetler/sehirler-arasi-nakliyat.html">Şehirler Arası Nakliyat</a></li>
+                        <li><a href="hizmetler/parca-yuk-nakliyati.html">Parsiyel Yük</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Kurumsal</h3>
+                    <ul>
+                        <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                        <li><a href="join-us.html">Bize Katılın</a></li>
+                        <li><a href="sofor-ol.html">Sürücü Ol</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>İletişim</h3>
+                    <ul>
+                        <li>📞 +90 850 123 45 67</li>
+                        <li>📧 info@qmove.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Qmove. Tüm hakları saklıdır.</p>
+                <div class="footer-links">
+                    <a href="#">Gizlilik Politikası</a>
+                    <a href="#">Kullanım Şartları</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/908501234567" class="whatsapp-float" aria-label="WhatsApp">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="white">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+    </a>
+
+    <!-- Scripts -->
+    <script src="js/mobile-menu.js"></script>
+</body>
+</html>
